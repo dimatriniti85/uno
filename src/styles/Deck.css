@@ -1,0 +1,66 @@
+.deck-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.deck {
+    position: relative;
+    width: 45px;
+    height: 65px;
+    cursor: pointer;
+}
+
+.deck-cards {
+    position: relative;
+    height: 100%;
+}
+
+.deck-card {
+    position: absolute;
+    width: 45px;
+    height: 65px;
+    border: 1px solid #fff;
+    border-radius: 4px;
+    background: linear-gradient(45deg, #1a237e, #283593);
+}
+
+.back-1 {
+    top: 0;
+    left: 0;
+    transform: rotate(-2deg);
+}
+
+.back-2 {
+    top: 1px;
+    left: 1px;
+    transform: rotate(0deg);
+}
+
+.back-3 {
+    top: 2px;
+    left: 2px;
+    transform: rotate(2deg);
+}
+
+.deck-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+}
+
+.deck-count {
+    background: rgba(255, 255, 255, 0.9);
+    color: #000;
+    padding: 1px 4px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 9px;
+}
+
+.deck-label {
+    color: #ccc;
+    font-size: 8px;
+}
